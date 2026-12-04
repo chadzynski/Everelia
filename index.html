@@ -14,6 +14,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<!-- animate.css v4 — vendored locally (animate-css/animate.css) -->
+<link rel="stylesheet" href="animate.min.css" />
 <style>
   :root{
     --bg:#f7f6f1;
@@ -212,6 +214,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .step.reveal:nth-child(2){--d:.20s}
   .step.reveal:nth-child(3){--d:.30s}
 
+  /* ---------- animate.css integration (v4) ---------- */
+  /* NOTE: the library only consumes --animate-delay via .animate__delay-* classes,
+     so delays are set directly here */
+  /* Hero graphic fades in just after the copy stagger begins */
+  .hero-visual.animate__animated{animation-delay:.35s;--animate-duration:.9s;}
+  /* CTA band gets the library's signature entrance, slightly slowed to match site pacing */
+  .cta-band .animate__animated{--animate-duration:.8s;}
+  .cta-band form.request.animate__animated{animation-delay:.15s;}
+  /* Library reduced-motion fallback rides on top of the site-wide block below */
+
   /* ---------- Responsive ---------- */
   @media(max-width:900px){
        .nav-links{display:none;}
@@ -317,7 +329,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <span><b>24/7</b> support ready</span>
       </div>
     </div>
-    <div class="hero-visual reveal" aria-hidden="true">
+    <div class="hero-visual animate__animated animate__fadeIn" aria-hidden="true">
       <svg viewBox="0 0 360 360" role="img">
         <circle class="ring" cx="180" cy="180" r="164" stroke-dasharray="3 9"/>
         <circle class="ring" cx="180" cy="180" r="118"/>
@@ -412,12 +424,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- ============ CTA BAND ============ -->
 <section class="cta-band" id="contact">
   <div class="wrap cta-grid">
-    <div class="cta-copy reveal">
+    <div class="cta-copy animate__animated animate__fadeInUp">
       <span class="eyebrow">Let's talk</span>
       <h2>Request more information about working with Everelia.</h2>
       <p>Tell us a little about what you need. We'll respond personally with the right next step — no sales scripts, no gatekeeping.</p>
     </div>
-    <form class="request reveal" id="request-form" novalidate>
+    <form class="request animate__animated animate__fadeInUp" id="request-form" novalidate>
       <div class="field">
         <label for="f-name">Your name</label>
         <input id="f-name" name="name" type="text" placeholder="Jane Doe" required />
