@@ -15,12 +15,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="robots" content="index, follow" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="preconnect" href="https://images.unsplash.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
 <style>
   :root{
     --ink:#0d1015;
-    --panel:#141922;
+    --panel:#161d29;
+    --edge:rgba(240,235,226,.42);
     --inset:#0f141b;
     --hairline:#262d38;
     --hairline-strong:#39424f;
@@ -91,7 +91,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .btn-brass:hover{background:var(--brass-deep);transform:translateY(-1px);}
   .btn-brass:hover svg{transform:translateX(3px);}
   .btn-brass:disabled{opacity:.6;cursor:default;transform:none;}
-  .btn-ghost{background:transparent;color:var(--warm);border-color:var(--hairline-strong);}
+  .btn-ghost{background:transparent;color:var(--warm);border-color:var(--edge);}
   .btn-ghost:hover{border-color:var(--brass);color:var(--brass);}
 
   /* ---------- Nav over the hero ---------- */
@@ -123,17 +123,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .hero-media{position:absolute;inset:0;overflow:hidden;background:var(--ink);}
   .hero-img{
     width:100%;height:100%;object-fit:cover;object-position:62% 38%;
-    filter:brightness(.7) contrast(1.06) saturate(.86);
+    filter:brightness(.78) contrast(1.05) saturate(.9);
     animation:hero-settle 1.6s var(--ease) both;
   }
   @keyframes hero-settle{from{transform:scale(1.06);}to{transform:scale(1);}}
   .hero-scrim{
     position:absolute;inset:0;pointer-events:none;
-    background:linear-gradient(to top,var(--ink) 0%,rgba(13,16,21,.92) 13%,rgba(13,16,21,.58) 32%,rgba(13,16,21,0) 60%);
+    background:linear-gradient(to top,var(--ink) 0%,rgba(13,16,21,.88) 9%,rgba(13,16,21,.42) 24%,rgba(13,16,21,0) 48%);
   }
   .hero-scrim-side{
     position:absolute;inset:0;pointer-events:none;
-    background:linear-gradient(to right,rgba(13,16,21,.62) 0%,rgba(13,16,21,.26) 38%,rgba(13,16,21,0) 60%);
+    background:linear-gradient(to right,rgba(13,16,21,.72) 0%,rgba(13,16,21,.40) 34%,rgba(13,16,21,.08) 52%,rgba(13,16,21,0) 64%);
   }
   .hero-scrim-top{
     position:absolute;top:0;left:0;right:0;height:150px;pointer-events:none;
@@ -141,7 +141,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .hero-inner{position:relative;z-index:2;width:100%;padding:140px 0 92px;}
   .hero-copy{max-width:780px;}
-  .hero-mark{width:56px;height:2px;background:var(--brass);margin-bottom:30px;}
+  .hero-mark{width:64px;height:2px;background:var(--brass);margin-bottom:20px;}
   .hero h1{
     font-size:clamp(50px,5.6vw,86px);line-height:1.02;letter-spacing:-.005em;
   }
@@ -183,19 +183,28 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .serv-row p{margin-top:10px;color:var(--muted);font-size:16px;max-width:64ch;}
   .caps{
     margin-top:16px;font-weight:600;font-size:12px;letter-spacing:.1em;
-    text-transform:uppercase;color:#d0a349;
+    text-transform:uppercase;color:var(--brass);
   }
 
   /* ---------- Statement + approach ---------- */
   .approach{background:var(--panel);border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline);padding:112px 0;}
   .approach .sec-h2{font-size:clamp(36px,4.2vw,58px);max-width:14ch;}
-  .stops{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;margin-top:80px;}
-  .stop .ghost{
-    font-family:var(--display);font-size:80px;line-height:1;
-    color:rgba(217,164,65,.24);font-variant-numeric:tabular-nums;
+  .path{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:76px;position:relative;}
+  .path::before{
+    content:"";position:absolute;top:8px;left:0;right:0;height:1px;
+    background:rgba(240,235,226,.30);
   }
-  .stop h3{font-family:var(--body);font-weight:700;font-size:20px;margin-top:20px;letter-spacing:-.01em;}
-  .stop p{margin-top:10px;color:var(--muted);font-size:15.5px;max-width:40ch;}
+  .station .mark{display:flex;align-items:center;gap:12px;position:relative;}
+  .station .dot{
+    width:17px;height:17px;border-radius:50%;flex:none;
+    background:var(--brass);border:4px solid var(--panel);
+  }
+  .station .num{
+    font-weight:700;font-size:13px;letter-spacing:.1em;
+    color:var(--brass);font-variant-numeric:tabular-nums;
+  }
+  .station h3{font-family:var(--body);font-weight:700;font-size:22px;margin-top:20px;letter-spacing:-.01em;}
+  .station p{margin-top:10px;color:var(--muted);font-size:16px;max-width:40ch;}
 
   /* ---------- Dispatch / contact ---------- */
   .dispatch{padding:112px 0 120px;}
@@ -211,6 +220,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   form.request{
     background:var(--panel);border:1px solid var(--hairline);border-top:2px solid var(--brass);
     border-radius:4px;padding:36px;
+    box-shadow:0 32px 72px -24px rgba(0,0,0,.75);
   }
   .field{margin-bottom:18px;}
   .field label{
@@ -232,7 +242,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .form-note.ok{color:var(--brass);}
 
   /* ---------- Footer ---------- */
-  footer{border-top:1px solid var(--hairline);padding:64px 0 36px;}
+  footer{border-top:1px solid var(--hairline);background:#0a0d12;padding:64px 0 36px;}
   .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px;margin-bottom:44px;}
   .foot-brand .brand{font-size:26px;}
   .foot-brand p{color:var(--muted);font-size:14.5px;max-width:38ch;margin-top:16px;}
@@ -258,8 +268,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .nav-links{display:none;}
     .hero{min-height:82vh;}
     .hero-inner{padding:120px 0 64px;}
-    .stops{grid-template-columns:1fr;gap:44px;margin-top:56px;}
-    .stop .ghost{font-size:60px;}
+    .path{grid-template-columns:1fr;gap:40px;margin-top:56px;}
+    .path::before{display:none;}
     .dispatch-grid{grid-template-columns:1fr;gap:44px;}
     .foot-grid{grid-template-columns:1fr 1fr;gap:32px;}
     .foot-brand{grid-column:1/-1;}
@@ -311,8 +321,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- ============ HERO ============ -->
 <section class="hero" id="home">
   <div class="hero-media" aria-hidden="true">
-    <!-- Hero photo: Unsplash photo-1497366754035-f200968a6e72, Unsplash License. Vendor to S3 before production deploy; swap candidate. -->
-    <img class="hero-img" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&w=1920&q=80" alt="" fetchpriority="high" decoding="async" />
+    <!-- Hero photo: vendored locally (assets/hero.jpg, 1920x1282). Source: Unsplash photo-1497366754035-f200968a6e72, Unsplash License (free commercial use; photographer credit unresolved). Swappable for brand photography. On promotion to root index.html, copy assets/ alongside it. -->
+    <img class="hero-img" src="assets/hero.jpg" width="1920" height="1282" alt="" fetchpriority="high" decoding="async" />
     <div class="hero-scrim"></div>
     <div class="hero-scrim-side"></div>
     <div class="hero-scrim-top"></div>
@@ -380,19 +390,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <div class="wrap">
     <h2 class="sec-h2">A partnership, not a transaction.</h2>
     <p class="sec-sub">We meet you where your technology is and move at your pace — with the same team from the first conversation through to delivery.</p>
-    <div class="stops">
-      <div class="stop">
-        <div class="ghost" aria-hidden="true">01</div>
+    <div class="path">
+      <div class="station">
+        <div class="mark"><span class="dot" aria-hidden="true"></span><span class="num">01</span></div>
         <h3>Listen first</h3>
         <p>We start by understanding your people, your goals, and your constraints — not by pushing a template.</p>
       </div>
-      <div class="stop">
-        <div class="ghost" aria-hidden="true">02</div>
+      <div class="station">
+        <div class="mark"><span class="dot" aria-hidden="true"></span><span class="num">02</span></div>
         <h3>One clear path</h3>
         <p>A pragmatic plan with clear priorities and honest trade-offs — written so a non-specialist can follow it.</p>
       </div>
-      <div class="stop">
-        <div class="ghost" aria-hidden="true">03</div>
+      <div class="station">
+        <div class="mark"><span class="dot" aria-hidden="true"></span><span class="num">03</span></div>
         <h3>Experience matters</h3>
         <p>With more than 20 years of experience, partner with one accountable ally for the whole journey.</p>
       </div>

@@ -44,3 +44,16 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 ## Working agreement (Adrian, 2026-12-04)
 
 'Draft' requests get a desktop-only viewable HTML file fast — no decision-page or reviewer ceremony on draft rounds. Adrian reacts to the artifact; deeper refinement (mobile, other pages, polish) follows his direction. The finish contract (review + DESIGN.md) applies when a direction is settled for production.
+
+## Round 2 (2026-12-13) — craft + rhythm pass, no direction change
+
+Adrian: "continue working on the draft." The dark editorial world and photo hero stand; this pass executed designer judgment inside the pin (fresh format + hero image).
+
+- Hero image vendored locally (draft/assets/hero.jpg, 1920x1282, Unsplash license, photographer credit unresolved) — no CDN hotlink; brand-photo swap remains open.
+- Scrim rebalanced: bottom band un-crushed so photo detail returns; left text zone deepened so the brass headline and ghost buttons read; image grade lifted (brightness .7 → .78).
+- New --edge token rgba(240,235,226,.42) (~3.7:1) replaces the failing #39424f border (~1.9:1) on ghost/nav buttons.
+- Approach rebuilt: ghosted 80px numerals (repeating the services ledger motif — the page's weakest stretch) → "path" stations: brass dots + small numerals on a hairline connector, drawing the "One clear path" copy literally. Station type joined the shared 22px/16px item scale.
+- --panel stepped to #161d29 and footer darkened to #0a0d12 so sections read as chapters; form card elevated with an offset-blur shadow.
+- One gold unified (caps line → --brass); hero brass rule tightened to the headline block.
+- Verified at 1440x900 over three render passes: GTM intact, SES form endpoint intact, no phone numbers, prefers-reduced-motion honored, hero loads from local assets. Remaining notes are taste-level (connector line quiet by design; open trailing end reads as "journey continues").
+- Still open: mobile pass (desktop-first draft), optional visible photo credit, production promotion only after Adrian approves.
