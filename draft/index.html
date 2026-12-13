@@ -2,17 +2,38 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<!-- Google Tag Manager (main site — everelia.com) -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','G-EQQBM0RSF0');</script>
-<!-- End Google Tag Manager -->
+<!-- Google tag (gtag.js) — GA4 measurement G-EQQBM0RSF0.
+     Fixed 2026-12-13: this GA4 measurement ID was loaded through the GTM container
+     endpoint (gtm.js), which only serves GTM- container scripts — the tag could never
+     fire. gtag.js is the correct loader for G- IDs. If a GTM- container exists, revert
+     to the gtm.js loader with that container ID instead. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQQBM0RSF0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-EQQBM0RSF0');
+</script>
+<!-- End Google tag -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Everelia — Technology, Managed End to End</title>
 <meta name="description" content="Everelia partners with growing organizations to run, improve, and protect their technology — management, consulting, helpdesk, and hardware under one accountable roof." />
 <meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://everelia.com/" />
+<!-- Open Graph / social sharing -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Everelia" />
+<meta property="og:title" content="Everelia — Technology, Managed End to End" />
+<meta property="og:description" content="Everelia partners with growing organizations to run, improve, and protect their technology — management, consulting, helpdesk, and hardware under one accountable roof." />
+<meta property="og:url" content="https://everelia.com/" />
+<meta property="og:image" content="https://everelia.com/assets/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A glass-walled office corridor at working depth." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Everelia — Technology, Managed End to End" />
+<meta name="twitter:description" content="Everelia partners with growing organizations to run, improve, and protect their technology — management, consulting, helpdesk, and hardware under one accountable roof." />
+<meta name="twitter:image" content="https://everelia.com/assets/og-image.jpg" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -322,12 +343,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     html{scroll-behavior:auto;}
   }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Everelia",
+  "url": "https://everelia.com/",
+  "description": "Technology consulting for growing organizations — technology management, technology consulting, helpdesk & support, and hardware management under one accountable partner.",
+  "email": "hello@everelia.com",
+  "image": "https://everelia.com/assets/og-image.jpg",
+  "knowsAbout": ["Technology Management", "Technology Consulting", "Helpdesk & Support", "Hardware Management"]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<!-- Google Tag Manager (noscript fallback) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=G-EQQBM0RSF0" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
 
 <!-- ============ NAV ============ -->
 <header class="nav">
@@ -359,7 +389,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="hero" id="home">
   <div class="hero-media" aria-hidden="true">
     <!-- Hero photo: vendored locally (assets/hero.jpg, 1920x1282). Source: Unsplash photo-1497366754035-f200968a6e72, Unsplash License (free commercial use; photographer credit unresolved — no attribution required by license). Confirmed by Adrian 2026-12-13: keep this image. On promotion to root index.html, copy assets/ alongside it. -->
-    <img class="hero-img" src="assets/hero.jpg" width="1920" height="1282" alt="" fetchpriority="high" decoding="async" />
+    <img class="hero-img" src="assets/hero.jpg" srcset="assets/hero-480.jpg 480w, assets/hero-960.jpg 960w, assets/hero.jpg 1920w" sizes="100vw" width="1920" height="1282" alt="" fetchpriority="high" decoding="async" />
     <div class="hero-scrim"></div>
     <div class="hero-scrim-side"></div>
     <div class="hero-scrim-top"></div>
