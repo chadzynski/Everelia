@@ -73,3 +73,11 @@ Adrian: "do a mobile pass." The desktop-first draft got real 390→1600 support.
 Adrian: "keep the current hero image." The vendored corridor photo (draft/assets/hero.jpg, Unsplash license) is final for this draft — no swap, no further candidate hunting. License requires no attribution; the photographer credit stays unresolved in the code comment and a visible credit line remains optional if Adrian ever wants one.
 
 Still open: production promotion only after Adrian approves.
+
+## Production promotion + deploy (2026-12-13)
+
+Adrian approved: "yes — change it, then deploy to prod." The "Service levels" caps fix landed (commit 6a36d23), the draft was promoted to root index.html with assets/hero.jpg vendored at root (2ba1f7a), and deployed: s3 sync + CloudFront invalidation. The skill's sync pattern was missing `--exclude ".git/*"` — a dry-run caught that it would have published the entire git history to the public bucket; the exclusion is now in the pattern and the everelia-deploy skill.
+
+Verified live: everelia.com + www + CloudFront direct all serve the new 25664-byte index.html (last-modified Dec 13) and hero.jpg (200, image/jpeg, 339724 bytes). Served HTML contains GTM G-EQQBM0RSF0, the SES endpoint, the evergreen copyright span, "Experience drives success", "Service levels", hello@everelia.com — and no phone numbers. Production local copy (/home/adrian/everelia-production/index.html) refreshed.
+
+Notes: bucket robots.txt already allows crawling (beta-era Disallow long gone) but references a sitemap.xml that does not exist in the bucket — minor, pre-existing. favicon.svg sits in the bucket unreferenced by both old and new index.html — pre-existing, no regression. draft/ remains the review record; future design edits go to draft/ then re-promote.
