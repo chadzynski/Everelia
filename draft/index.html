@@ -2,19 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<!-- Google tag (gtag.js) — GA4 measurement G-EQQBM0RSF0.
-     Fixed 2026-12-13: this GA4 measurement ID was loaded through the GTM container
-     endpoint (gtm.js), which only serves GTM- container scripts — the tag could never
-     fire. gtag.js is the correct loader for G- IDs. If a GTM- container exists, revert
-     to the gtm.js loader with that container ID instead. -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQQBM0RSF0"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-EQQBM0RSF0');
-</script>
-<!-- End Google tag -->
+<!-- Google Tag Manager (container GTM-PGJP9NMW — everelia.com).
+     GA4 (G-EQQBM0RSF0) and the Google tag (GT-PJNQ9CKH) fire from tags configured
+     inside this container — do NOT add a standalone gtag.js config here (double-counting).
+     History 2026-12-13: the head originally loaded this container's GA4 measurement ID
+     through the gtm.js endpoint (wrong ID type — nothing could fire); replaced with the
+     proper container loader below. -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PGJP9NMW');</script>
+<!-- End Google Tag Manager -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Everelia — Technology, Managed End to End</title>
 <meta name="description" content="Everelia partners with growing organizations to run, improve, and protect their technology — management, consulting, helpdesk, and hardware under one accountable roof." />
@@ -358,6 +357,9 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
+<!-- Google Tag Manager (noscript fallback) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PGJP9NMW" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 
 <!-- ============ NAV ============ -->
 <header class="nav">
