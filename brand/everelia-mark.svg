@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Everelia brand mark — MASTER LOGO (vector).
+  Design approved by Adrian 2026-12-13 (same "E." motif as the live favicon).
+  Letterform: "E" outlined from Gelasio Bold (Georgia-metric serif, OFL — Google Fonts),
+  converted to path so the mark renders identically on any system (no font dependency).
+  Palette: site ink #0d1015, brass #d9a441 (matches everelia.com).
+  PNG exports of this mark live beside this file (128/256/512/1024).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="Everelia">
+  <!-- Rounded square background — site ink -->
+  <rect width="100" height="100" rx="22" fill="#0d1015"/>
+
+  <!-- Serif E in brass — outlined glyph, optically centered, baseline-seated -->
+  <path d="M110 51Q110 84 143 88Q191 92 240.0 105.5Q289 119 289 152V1234Q289 1277 263.5 1296.0Q238 1315 203.0 1321.5Q168 1328 137 1331Q116 1333 108.5 1339.5Q101 1346 101 1368Q101 1379 109.5 1399.0Q118 1419 135 1419H1294L1329 1094Q1331 1077 1312.5 1068.5Q1294 1060 1283 1060Q1267 1060 1245.0 1065.5Q1223 1071 1211 1093Q1171 1168 1147.5 1218.5Q1124 1269 1096.0 1294.5Q1068 1320 1014 1320H623V778H890Q916 782 938.0 816.0Q960 850 974.5 889.5Q989 929 991 949Q993 969 1007.0 975.0Q1021 981 1037 981Q1048 981 1070.0 972.5Q1092 964 1092 947V504Q1092 487 1070.0 478.5Q1048 470 1037 470Q1021 470 1005.5 477.0Q990 484 988 503Q987 525 972.5 567.5Q958 610 935.0 646.0Q912 682 884 682H623V197Q623 142 652.0 123.0Q681 104 714 101H1003Q1093 101 1151.5 162.0Q1210 223 1279 373Q1287 391 1309.0 398.5Q1331 406 1347 406Q1366 406 1386.5 397.5Q1407 389 1409 372L1369 0H144Q127 0 118.5 20.0Q110 40 110 51Z" transform="translate(18.717,71.0) scale(0.028189,-0.028189)" fill="#d9a441"/>
+
+  <!-- Brass dot — the wordmark's signature period -->
+  <circle cx="69" cy="65" r="7.5" fill="#d9a441"/>
+</svg>
