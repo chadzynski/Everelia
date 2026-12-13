@@ -1,21 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 
-  SVG FAVICON for Everelia — Small Business Tech Help
-  Serves directly to all major browsers (Chrome, Firefox, Safari, Edge)
-  Sizes: scalable vector format adapts to any icon size needed
+<!--
+  Everelia brand favicon — live since 2026-12-13 (approved by Adrian).
+  Mirrors the wordmark: site-ink field (#0d1015), brass serif E (#d9a441), brass dot — the "E." motif.
+  Serif stack: Georgia fallback — web fonts are unavailable in favicon context; each platform renders its best serif.
+  Prior icon (September-era blue/amber) remains in git history at commit c55c8d1.
+  Master logo assets (larger formats): brand/ directory in this repo (excluded from site deploys).
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <!-- Rounded square background -->
-  <rect width="100" height="100" rx="22" fill="#2563eb"/>
-  
-  <!-- Letter E icon in white -->
-  <text x="50" y="58" text-anchor="middle" dominant-baseline="middle"
-        font-family="'Segoe UI', 'SF Pro Display', -apple-system, system-ui, sans-serif"
-        font-weight="700" font-size="46" fill="#ffffff">E</text>
-  
-  <!-- Small accent circle top-right -->
-  <circle cx="82" cy="18" r="12" fill="#f59e0b"/>
-  <text x="82" y="22" text-anchor="middle" dominant-baseline="middle"
-        font-family="'Segoe UI', 'SF Pro Display', -apple-system, system-ui, sans-serif"
-        font-weight="700" font-size="16" fill="#ffffff">+</text>
+  <!-- Rounded square background — site ink -->
+  <rect width="100" height="100" rx="22" fill="#0d1015"/>
+
+  <!-- Serif E in brass, optically centered; heavier size for small-size legibility -->
+  <text x="40" y="51" text-anchor="middle" dominant-baseline="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-weight="700" font-size="58" fill="#d9a441">E</text>
+
+  <!-- Brass dot — the wordmark's signature period, seated on the E's baseline -->
+  <circle cx="69" cy="65" r="7.5" fill="#d9a441"/>
 </svg>
