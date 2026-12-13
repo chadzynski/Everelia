@@ -166,16 +166,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .services{padding:112px 0 96px;border-top:1px solid var(--hairline);}
   .ledger{margin-top:64px;border-top:1px solid var(--hairline);}
   .serv-row{
-    display:grid;grid-template-columns:140px 1fr;gap:36px;
     padding:44px 0;border-bottom:1px solid var(--hairline);
     transition:border-color .2s var(--ease);
   }
   .serv-row:hover{border-bottom-color:var(--hairline-strong);}
   .serv-row:hover h3{color:var(--brass);}
-  .serv-num{
-    font-family:var(--display);font-size:52px;line-height:1;color:var(--brass);
-    font-variant-numeric:tabular-nums;
-  }
   .serv-row h3{
     font-family:var(--body);font-weight:700;font-size:22px;letter-spacing:-.01em;
     transition:color .2s var(--ease);
@@ -261,7 +256,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   /* ---------- Responsive safety (desktop-first draft; mobile pass comes later) ---------- */
   @media(max-width:1020px){
-    .serv-row{grid-template-columns:100px 1fr;gap:24px;}
     .dispatch-grid{gap:48px;}
   }
   @media(max-width:900px){
@@ -281,8 +275,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .hero-cta{flex-direction:column;align-items:stretch;}
     .hero-cta .btn{width:100%;}
     .services,.approach,.dispatch{padding:72px 0;}
-    .serv-row{grid-template-columns:1fr;gap:10px;padding:32px 0;}
-    .serv-num{font-size:38px;}
+    .serv-row{padding:32px 0;}
     .row2{grid-template-columns:1fr;}
     form.request{padding:24px;}
     .foot-grid{grid-template-columns:1fr;gap:28px;margin-bottom:28px;}
@@ -331,7 +324,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div class="hero-copy">
       <div class="hero-mark" aria-hidden="true"></div>
       <h1>The steady hand behind your <em>technology.</em></h1>
-      <p class="lead">Everelia partners with growing organizations to run, improve, and protect their technology — from day-to-day helpdesk and hardware through to strategy and transformation.</p>
+      <p class="lead">Everelia partners with growing organizations to run, improve, and protect their technology. Everything from technical strategy and transformation to day to day helpdesk and hardware.</p>
       <div class="hero-cta">
         <a class="btn btn-brass" href="#contact">
           Request more information
@@ -347,10 +340,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="services" id="services">
   <div class="wrap">
     <h2 class="sec-h2">Four ways we keep technology working for you.</h2>
-    <p class="sec-sub">Whether you need us to run the day-to-day, advise on a decision, or lead a change, one accountable team covers the whole picture — no juggling three vendors.</p>
+    <p class="sec-sub">Whether you need us to run the day to day, advise on a decision, or lead a change, one accountable team covers the whole picture — no juggling three vendors.</p>
     <div class="ledger">
       <article class="serv-row">
-        <div class="serv-num">01</div>
         <div>
           <h3>Technology Management</h3>
           <p>Ongoing oversight of your systems, people, and vendors so nothing slips through. We keep the lights on and the road ahead clear.</p>
@@ -358,26 +350,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </div>
       </article>
       <article class="serv-row">
-        <div class="serv-num">02</div>
         <div>
           <h3>Technology Consulting</h3>
-          <p>Independent, senior advice on what to buy, build, or change. We help you decide with confidence — and make the case to the people who fund it.</p>
+          <p>Independent, senior advice on what to buy, build, or change. We help you decide with confidence and make the case to the people who fund it.</p>
           <div class="caps">Strategy · Architecture · Roadmaps</div>
         </div>
       </article>
       <article class="serv-row">
-        <div class="serv-num">03</div>
         <div>
           <h3>Helpdesk &amp; Support</h3>
-          <p>A responsive helpdesk for your people — fast triage, clear communication, and issues resolved the first time, not escalated into churn.</p>
+          <p>A responsive helpdesk for your people that includes fast triage, clear communication, and issues resolved the first time, not escalated into churn.</p>
           <div class="caps">Tier 1–3 · SLAs · User support</div>
         </div>
       </article>
       <article class="serv-row">
-        <div class="serv-num">04</div>
         <div>
           <h3>Hardware Management</h3>
-          <p>Full lifecycle care for your devices — procurement, imaging, tracking, maintenance, and secure retirement when it's time for replacement.</p>
+          <p>Full lifecycle care for your devices. Procurement, imaging, tracking, maintenance, and secure retirement when it's time for replacement.</p>
           <div class="caps">Procurement · Asset tracking · Lifecycle</div>
         </div>
       </article>
@@ -389,17 +378,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="approach" id="approach">
   <div class="wrap">
     <h2 class="sec-h2">A partnership, not a transaction.</h2>
-    <p class="sec-sub">We meet you where your technology is and move at your pace — with the same team from the first conversation through to delivery.</p>
+    <p class="sec-sub">We meet you where your technology is and move at your pace with the same team from the first conversation through to delivery.</p>
     <div class="path">
       <div class="station">
         <div class="mark"><span class="dot" aria-hidden="true"></span><span class="num">01</span></div>
         <h3>Listen first</h3>
-        <p>We start by understanding your people, your goals, and your constraints — not by pushing a template.</p>
+        <p>We start by understanding your people, your goals, and your constraints, not by pushing a template.</p>
       </div>
       <div class="station">
         <div class="mark"><span class="dot" aria-hidden="true"></span><span class="num">02</span></div>
         <h3>One clear path</h3>
-        <p>A pragmatic plan with clear priorities and honest trade-offs — written so a non-specialist can follow it.</p>
+        <p>A pragmatic plan with clear priorities and honest trade-offs written so that anyone can follow it.</p>
       </div>
       <div class="station">
         <div class="mark"><span class="dot" aria-hidden="true"></span><span class="num">03</span></div>
@@ -469,13 +458,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       </div>
     </div>
     <div class="foot-base">
-      <span>© 2026 Everelia. All rights reserved.</span>
+      <span>© <span id="copyright-year">2026</span> Everelia. All rights reserved.</span>
       <span>Technology that works — for the people who rely on it.</span>
     </div>
   </div>
 </footer>
 
 <script>
+  // Evergreen copyright year
+  document.getElementById('copyright-year').textContent = new Date().getFullYear();
+
   // Contact form -> submits to API Gateway + Lambda (SES email)
   const form = document.getElementById('request-form');
   const note = document.getElementById('form-note');
@@ -519,11 +511,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         form.reset();
       } else {
         const errData = await response.json().catch(() => ({}));
-        note.textContent = errData.error || 'Something went wrong. Please email us directly.';
+        note.textContent = errData.error || 'Something went wrong. We\'ve logged the error. Please email us directly.';
         note.className = 'form-note err';
       }
     } catch (err) {
-      note.textContent = 'Network error. Please try again or email us directly.';
+      note.textContent = 'Network error. We\'ve logged the error. Please try again or email us directly.';
       note.className = 'form-note err';
     }
 
