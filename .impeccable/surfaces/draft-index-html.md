@@ -95,3 +95,5 @@ Adrian: "pivot over to getting the website to appear in google searches, general
 - Verified live: all tags in served HTML, JSON-LD parses, all assets 200, 301s working, no phone numbers.
 
 Handed to Adrian: Google Search Console property + sitemap submission (needs his Google account — DNS TXT via Route53 or meta-tag verification; I handle the AWS/site side once he has the token). Suggested next phases: www→apex redirect function, Google Business Profile for local search, off-page/backlinks.
+
+**Analytics addendum (same day)**: Adrian confirmed the setup lives in Google Tag Manager (screenshot: container `GTM-PGJP9NMW` wired to GA4 `G-EQQBM0RSF0` + Google tag `GT-PJNQ9CKH`; container never installed on the site — "Finish connecting your website", "No Recent Data"). Installed the canonical GTM loader + noscript with the container ID (commit 2dd1e17, verified live); removed the standalone gtag.js config so the container's tags own tracking (no double-counting). PRODUCT.md + site-invariants reference updated. Adrian's side: complete the GTM wizard, confirm a GA4 tag + trigger exist and the container is published, then verify via Preview mode / GA4 real-time.

@@ -22,7 +22,7 @@ One accountable partner for the whole technology picture — management, consult
 
 - Single-page marketing landing; static HTML deployed to S3 + CloudFront behind everelia.com (see everelia-deploy skill).
 - Contact form POSTs JSON `{name, email, org, message}` to an API Gateway + Lambda endpoint (SES): `https://1tlxbtu39g.execute-api.us-east-1.amazonaws.com/prod/`.
-- GA4 analytics via gtag.js (measurement `G-EQQBM0RSF0`) — fixed 2026-12-13 from a misformatted GTM-container loader (a `G-` measurement ID loaded via `gtm.js` could never fire); the tag must be preserved in any rebuild. If Adrian supplies a `GTM-` container ID, that loader replaces it.
+- Google Tag Manager container `GTM-PGJP9NMW` is installed — canonical gtm.js loader + noscript iframe must be preserved in any rebuild. GA4 (`G-EQQBM0RSF0`) and the Google tag (`GT-PJNQ9CKH`) fire from tags configured inside the container; never add a standalone gtag.js config to the HTML (double-counting). History: the head originally carried the GA4 measurement ID in the GTM loader slot (wrong ID type — nothing fired); fixed 2026-12-13.
 - Redesign drafts are built as review artifacts and replace the production `index.html` only after Adrian's approval.
 
 ## Capabilities and Constraints
