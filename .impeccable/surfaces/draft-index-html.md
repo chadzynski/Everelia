@@ -56,4 +56,14 @@ Adrian: "continue working on the draft." The dark editorial world and photo hero
 - --panel stepped to #161d29 and footer darkened to #0a0d12 so sections read as chapters; form card elevated with an offset-blur shadow.
 - One gold unified (caps line → --brass); hero brass rule tightened to the headline block.
 - Verified at 1440x900 over three render passes: GTM intact, SES form endpoint intact, no phone numbers, prefers-reduced-motion honored, hero loads from local assets. Remaining notes are taste-level (connector line quiet by design; open trailing end reads as "journey continues").
-- Still open: mobile pass (desktop-first draft), optional visible photo credit, production promotion only after Adrian approves.
+- Still open: optional visible photo credit, production promotion only after Adrian approves. (Mobile pass completed same day — see below.)
+
+## Mobile pass (2026-12-13)
+
+Adrian: "do a mobile pass." The desktop-first draft got real 390→1600 support.
+
+- Cascade bug found + fixed: `.hero-inner` carries the `.wrap` class, and its own padding rule (same specificity, later source) overrode the wrap's side padding at every width — hero copy sat 32px left of every section; at ≤640 the mobile `.wrap` rule erased hero-inner's padding entirely (CTA flush with the hero bottom, 0px slack). Hero-inner padding is now self-contained per breakpoint (140/32/92 desktop, 120/32/64 ≤900, 120/18/72 ≤640). Copy aligns with sections at 390/768/1440 — verified.
+- Mobile menu: hamburger (44×44, two-bar → X morph) + solid ink panel with Services/Approach/Contact at ≤900. Closes on link tap and Escape; aria-expanded/aria-controls; reduced-motion safe. Desktop unchanged (burger hidden).
+- Header crowding fixed at ≤640: brand 25px, nav CTA 12px/tighter padding — the burger had been clipped off-screen by overflow-x:hidden at 390.
+- Mobile tuning: hero bottom slack 72px; caps line-height 1.8 (wraps cleanly at 390); textarea min-height 120; footer link tap rows at 12px padding; footer grid gap tightened to 20px.
+- Verified at 390/768/1440: zero horizontal overflow, menu open/close/Escape behavior, cross-section alignment, tap targets ≥44px.
