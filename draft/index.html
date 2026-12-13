@@ -604,6 +604,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         note.textContent = 'Thanks, ' + name.split(' ')[0] + '! We\'ll be in touch soon.';
         note.className = 'form-note ok';
         form.reset();
+        // Conversion signal for GTM -> GA4 key event. Event-only: no visitor PII
+        // (name/email/org) is pushed to the dataLayer or analytics.
+        if (window.dataLayer) {
+          dataLayer.push({ event: 'contact_form_success' });
+        }
       } else {
         const errData = await response.json().catch(() => ({}));
         note.textContent = errData.error || 'Something went wrong. We\'ve logged the error. Please email us directly.';
