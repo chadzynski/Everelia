@@ -81,3 +81,17 @@ Adrian approved: "yes — change it, then deploy to prod." The "Service levels" 
 Verified live: everelia.com + www + CloudFront direct all serve the new 25664-byte index.html (last-modified Dec 13) and hero.jpg (200, image/jpeg, 339724 bytes). Served HTML contains GTM G-EQQBM0RSF0, the SES endpoint, the evergreen copyright span, "Experience drives success", "Service levels", hello@everelia.com — and no phone numbers. Production local copy (/home/adrian/everelia-production/index.html) refreshed.
 
 Notes: bucket robots.txt already allows crawling (beta-era Disallow long gone). It referenced a sitemap.xml that did not exist — generated and deployed 2026-12-13 (single canonical URL https://everelia.com/, lastmod deploy date, application/xml + no-cache; lives at repo root so future syncs carry it). favicon.svg: September-era blue/amber icon was vendored + wired per Adrian ("add it in"), then he approved the brand-matched alternative ("Brand match it. I like it.") — the ink + brass "E." mark is now live (verified: brass present, old blue gone). A platform-identical path-outlined master + PNG exports (128/256/512/1024) live in `brand/` for Google Workspace use — that directory is excluded from site deploys. Letterform source: Gelasio Bold (Georgia-metric, OFL) via fontTools outline extraction.
+
+## SEO round (2026-12-13)
+
+Adrian: "pivot over to getting the website to appear in google searches, general SEO, etc." Audit + fixes shipped (commit 5ba8cbc):
+
+- **Analytics loader fix**: GA4 measurement `G-EQQBM0RSF0` was loaded through the GTM container endpoint (`gtm.js` serves `GTM-` containers only) — it could never fire. Replaced with the proper gtag.js loader + inline config; GTM noscript iframe removed (gtag.js has none). Caveat: `googletagmanager.com` is connection-refused from this server's network (egress block — fonts.googleapis.com works as control), so the measurement ID's validity could NOT be endpoint-verified from here. Adrian to confirm the ID (or supply a `GTM-` container) and check GA4 real-time / Tag Assistant from his browser.
+- **CloudFront `https-only` → `redirect-to-https`**: `http://` was a dead-end 403; now 301s to https (verified both hosts). Config change via get-distribution-config + update-distribution with ETag match.
+- **Canonical** link pins the apex; www still serves duplicate content — a www→apex 301 via CloudFront Function offered as optional follow-up (canonical handles consolidation without infra risk).
+- **Open Graph + Twitter cards** with a 1200×630 og:image (canvas-cropped from the hero, focus-matched to the on-page crop).
+- **JSON-LD Organization schema** — confirmed facts only (name, url, description, email, image, knowsAbout = the four services). No address/phone: unconfirmed / binding no-phone policy.
+- **Responsive hero**: srcset 480w/960w/1920w (canvas-generated) — mobile hero download 340KB → 31KB; desktop still selects 1920w.
+- Verified live: all tags in served HTML, JSON-LD parses, all assets 200, 301s working, no phone numbers.
+
+Handed to Adrian: Google Search Console property + sitemap submission (needs his Google account — DNS TXT via Route53 or meta-tag verification; I handle the AWS/site side once he has the token). Suggested next phases: www→apex redirect function, Google Business Profile for local search, off-page/backlinks.
