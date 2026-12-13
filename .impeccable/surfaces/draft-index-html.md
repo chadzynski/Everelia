@@ -67,3 +67,9 @@ Adrian: "do a mobile pass." The desktop-first draft got real 390→1600 support.
 - Header crowding fixed at ≤640: brand 25px, nav CTA 12px/tighter padding — the burger had been clipped off-screen by overflow-x:hidden at 390.
 - Mobile tuning: hero bottom slack 72px; caps line-height 1.8 (wraps cleanly at 390); textarea min-height 120; footer link tap rows at 12px padding; footer grid gap tightened to 20px.
 - Verified at 390/768/1440: zero horizontal overflow, menu open/close/Escape behavior, cross-section alignment, tap targets ≥44px.
+
+## Hero image confirmed (2026-12-13)
+
+Adrian: "keep the current hero image." The vendored corridor photo (draft/assets/hero.jpg, Unsplash license) is final for this draft — no swap, no further candidate hunting. License requires no attribution; the photographer credit stays unresolved in the code comment and a visible credit line remains optional if Adrian ever wants one.
+
+Still open: production promotion only after Adrian approves.
